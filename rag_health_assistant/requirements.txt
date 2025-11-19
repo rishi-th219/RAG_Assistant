@@ -1,0 +1,9 @@
+pandas
+numpy
+faiss-cpu
+sentence-transformers
+transformers
+accelerate
+bitsandbytes
+streamlit
+tqdm
